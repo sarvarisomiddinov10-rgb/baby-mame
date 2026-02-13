@@ -1,0 +1,75 @@
+.row {
+    display: flex;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 20px;
+}
+
+a {
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+}
+
+nav {
+    display: flex;
+    background-color: white;
+    padding: px;
+    justify-content: space-between;
+}
+
+.ramka {
+    height: 500px;
+    width: 1000px;
+}
+
+a:hover {
+    color: dimgray;
+    transition: 0.5s;
+}
+
+.rasm {
+    height: 300px;
+    width: 400px;
+    margin-left: 680px;
+    margin-top: -800px;
+    position: relative;
+    top: -120px;
+    right: 70px;
+}
+
+.ramka2 {
+    height: 300px;
+    width: 350px;
+}
+
+.text {
+    font-size: 40px;
+    position: relative;
+    top: -450px;
+}
+
+.text2 {
+    font-size: 40px;
+    position: relative;
+    top: -480px;
+}
+
+.text3 {
+    position: relative;
+    top: -500px;
+    color: dimgrey;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    position: relative;
+    top: -480px;
+}
+
+button:hover {
+    background-color: rgb(36, 53, 168);
+}
